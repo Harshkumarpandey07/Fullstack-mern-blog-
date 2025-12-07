@@ -1,8 +1,5 @@
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Tools: MERN, Google OAuth
+• Developed a full-stack blog platform with user authentication and Google OAuth integration, implementing secure and scalable backend architecture.
+• Built a role-based admin panel for managing users, posts, and categories.
+• Implemented CRUD operations with secure backend APIs and data validation.
+• Added analytics dashboard to track user engagement, post activity, and traffic insights.
